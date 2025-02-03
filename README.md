@@ -6,8 +6,8 @@
     - stls for battery, router, jetson, standoffs, etc.
 - parts
     - custom parts (intended for base and middle plate designs, prob not needed)
-assembly.FCStd: main
-db21j_assembly.FCStd: duckiebot assembly for reference
+- assembly.FCStd: main
+- db21j_assembly.FCStd: duckiebot assembly for reference
 
 ## Notes
 
