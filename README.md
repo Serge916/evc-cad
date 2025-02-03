@@ -12,7 +12,7 @@ db21j_assembly.FCStd: duckiebot assembly for reference
 ## Notes
 
 - All assemblies are eyeballed, measure actual dims for designing base plate.
-- db21j blender [files](https://github.com/duckietown/gym-duckietown/tree/master/gym_duckietown/meshes)
+- db21j blender files from [here](https://github.com/duckietown/gym-duckietown/tree/master/gym_duckietown/meshes) and [here](https://github.com/duckietown/dt-ros-commons/tree/daffy/packages/duckietown/urdf/meshes/duckiebot/DB21M).
 - Battery dims: 62 x 100 x 24.5 mm, from [store page](https://get.duckietown.com/products/duckiebattery)
 - Wheel dims might be wrong. Caster wheel standoff will be adjusted depending on what the actual wheel dims are.
 
