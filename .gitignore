@@ -6,3 +6,5 @@
 *.FCBak
 *.bak
 .histfile
+*.gcode
+toPrint/*.stl
